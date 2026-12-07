@@ -43,6 +43,16 @@ const mediaItems = [
     sortDate: '2025-11-30'
   },
   {
+    id: 29,
+    type: 'video',
+    title: 'Governing Agents: The Next Great Challenge',
+    platform: 'Ripple Swell 2026',
+    date: 'November 24, 2026',
+    url: 'https://www.youtube.com/watch?v=bG6ci2Nq5yA',
+    color: '#0EA5E9',
+    sortDate: '2026-11-24'
+  },
+  {
     id: 15,
     type: 'video',
     title: 'Understanding Bitcoin, Smart Contracts and NFTs',
