@@ -8,6 +8,7 @@ export interface PressAppearance {
 
 // Raw list derived from provided CSV attachment (2010-2025)
 export const pressAppearances: PressAppearance[] = [
+  { date: '2026-11-24', title: 'Governing Agents: The Next Great Challenge', outlet: 'Ripple Swell 2026 (YouTube)', type: 'Video', url: 'https://www.youtube.com/watch?v=bG6ci2Nq5yA' },
   { date: '2025-09-23', title: 'Operationalize AI Accountability: A Leadership Playbook', outlet: 'Knowledge at Wharton', type: 'Article', url: 'https://knowledge.wharton.upenn.edu/article/operationalize-ai-accountability-a-leadership-playbook/' },
   { date: '2025-02-12', title: 'An Honest Accounting of AI', outlet: 'The Philadelphia Citizen', type: 'Article', url: 'https://thephiladelphiacitizen.org/an-honest-accounting-of-ai/' },
   { date: '2025-02-07', title: 'Why Accountability Matters in AI Development and Governance', outlet: 'Knowledge at Wharton Podcast', type: 'Podcast', url: 'https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/why-accountability-matters-in-ai-development-and-governance/' },
